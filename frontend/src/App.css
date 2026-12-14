@@ -1,0 +1,258 @@
+﻿@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+    font-family: "Inter", sans-serif;
+    color: #17233c;
+    background: #f4f6fb;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-width: 320px;
+    background: #f4f6fb;
+    font-family: "Inter", sans-serif;
+}
+
+.login-page {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: linear-gradient(135deg, #101c38, #244c82);
+}
+
+.login-card {
+    background: white;
+    width: 100%;
+    max-width: 430px;
+    padding: 38px;
+    border-radius: 18px;
+    box-shadow: 0 20px 60px #07152d55;
+}
+
+.login-card h1 {
+    font-size: 27px;
+    font-weight: 800;
+    margin-top: 18px;
+}
+
+.brand-mark {
+    display: inline-grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: #214c89;
+    color: white;
+    font-weight: 800;
+}
+
+.muted, .login-footer {
+    color: #77839a;
+    font-size: 13px;
+}
+
+.login-footer {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.login-card label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.app-layout {
+    min-height: 100vh;
+    display: flex;
+}
+
+.sidebar {
+    width: 260px;
+    background: #14233f;
+    color: white;
+    padding: 25px 17px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.sidebar-brand, .profile-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sidebar-brand strong, .sidebar-brand small,
+.profile-box strong, .profile-box small {
+    display: block;
+}
+
+.sidebar-brand small, .profile-box small {
+    color: #a9b6cb;
+    font-size: 11px;
+    margin-top: 4px;
+    text-transform: capitalize;
+}
+
+.profile-box {
+    margin: 35px 0 25px;
+    padding: 15px 8px;
+    border-top: 1px solid #ffffff20;
+    border-bottom: 1px solid #ffffff20;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #e0eaff;
+    color: #183d72;
+    font-weight: 800;
+}
+
+.sidebar nav {
+    display: grid;
+    gap: 7px;
+}
+
+.nav-item {
+    text-align: left;
+    border: 0;
+    background: transparent;
+    color: #c6d0e1;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.nav-item:hover, .nav-item.selected {
+    color: white;
+    background: #294873;
+}
+
+.logout-button {
+    margin-top: auto;
+    padding: 12px;
+    background: #a93c4b;
+    border: 0;
+    border-radius: 8px;
+    color: white;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 32px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.topbar h2 {
+    font-weight: 800;
+    font-size: 25px;
+}
+
+.topbar p {
+    color: #77839a;
+    margin: 0;
+}
+
+.welcome-banner {
+    padding: 30px;
+    color: white;
+    border-radius: 15px;
+    background: linear-gradient(120deg, #214b83, #3574ad);
+    margin-bottom: 24px;
+}
+
+.welcome-banner h2 {
+    font-weight: 800;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 17px;
+    margin-bottom: 25px;
+}
+
+.stat-card, .panel {
+    background: white;
+    border-radius: 13px;
+    padding: 23px;
+    box-shadow: 0 4px 18px #17233c0a;
+    margin-bottom: 20px;
+}
+
+.stat-card p {
+    color: #77839a;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.stat-card h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #244e85;
+}
+
+.panel h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.record {
+    border: 1px solid #e9edf4;
+    border-radius: 9px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+.record p {
+    font-size: 13px;
+    margin-bottom: 7px;
+    overflow-wrap: anywhere;
+}
+
+.record h5 {
+    font-weight: 700;
+}
+
+.empty {
+    color: #8792a5;
+    font-size: 14px;
+}
+
+@media(max-width: 760px) {
+    .app-layout { flex-direction: column; }
+
+    .sidebar { width: 100%; }
+
+    .sidebar nav {
+        display: flex;
+        overflow-x: auto;
+        padding-bottom: 10px;
+    }
+
+    .nav-item { white-space: nowrap; }
+
+    .logout-button { margin-top: 15px; }
+
+    .main-content { padding: 20px 14px; }
+
+    .topbar h2 { font-size: 21px; }
+
+    .login-card { padding: 27px; }
+}
